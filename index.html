@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>有限会社亀屋 会社案内</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        bakery: {
+                            light: '#FFFBF0', // 温かみのある背景色
+                            DEFAULT: '#E6A141', // こんがり焼けたパンの色
+                            dark: '#8B5A2B', // 深いブラウン
+                            accent: '#D9534F' // アクセントの赤み（明太などのイメージ）
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['"Noto Sans JP"', '"Hiragino Kaku Gothic ProN"', 'Meiryo', 'sans-serif'],
+                        serif: ['"Noto Serif JP"', '"Hiragino Mincho ProN"', 'serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Noto+Serif+JP:wght@400;700&display=swap');
+        body {
+            font-family: 'Noto Sans JP', sans-serif;
+        }
+        h1, h2, h3, .font-serif {
+            font-family: 'Noto Serif JP', serif;
+        }
+        /* 印刷用のスタイル調整 */
+        @media print {
+            body { background-color: white !important; }
+            .print-break { page-break-before: always; }
+            .shadow-lg, .shadow-md { box-shadow: none !important; border: 1px solid #e5e7eb; }
+        }
+    </style>
+</head>
+<body class="bg-bakery-light text-gray-800 antialiased">
+
+    <!-- ヘッダー / ヒーローセクション -->
+    <header class="bg-white shadow-sm relative overflow-hidden">
+        <div class="max-w-6xl mx-auto px-4 py-8 md:py-16 grid md:grid-cols-2 gap-8 items-center">
+            <div class="z-10 relative">
+                <div class="inline-block px-3 py-1 mb-4 text-sm font-semibold text-bakery-dark bg-orange-100 rounded-full">
+                    SINCE 1952
+                </div>
+                <h1 class="text-4xl md:text-5xl font-bold text-bakery-dark mb-4 leading-tight">
+                    有限会社亀屋 <br>
+                    <span class="text-2xl md:text-3xl font-normal text-gray-600 mt-2 block">会社案内</span>
+                </h1>
+                <p class="text-lg text-gray-700 leading-relaxed mb-6">
+                    下町・墨田区エリアの皆様に<br>「焼きたての美味しさ」をお届けしてまいりました。
+                </p>
+            </div>
+            <div class="z-10">
+                <img src="かめぱんトップ画面.png" alt="かめぱん 店舗風景" class="w-full h-auto rounded-xl shadow-lg border-4 border-white" onerror="this.onerror=null; this.src='https://placehold.co/800x600?text=かめぱん店舗風景';">
+            </div>
+        </div>
+        <!-- 装飾的な背景 -->
+        <div class="absolute top-0 right-0 -mr-20 -mt-20 w-64 h-64 rounded-full bg-orange-50 opacity-50 z-0"></div>
+    </header>
+
+    <main class="max-w-5xl mx-auto px-4 py-12 space-y-20">
+
+        <!-- ご挨拶とプロフィール -->
+        <section class="grid md:grid-cols-2 gap-12 items-start">
+            <div class="bg-white p-8 rounded-2xl shadow-md border-t-4 border-bakery">
+                <h2 class="text-2xl font-bold text-bakery-dark mb-6 flex items-center">
+                    <i data-lucide="message-circle" class="mr-3 text-bakery"></i> ご挨拶
+                </h2>
+                <div class="space-y-4 text-gray-700 leading-loose">
+                    <p>
+                        昭和27年の創業以来、私たち有限会社亀屋は、下町・墨田区立花および江東区エリアの皆様に「焼きたての美味しさ」をお届けしてまいりました。
+                    </p>
+                    <p>
+                        「地域に愛されるパン屋」をモットーに、時代ごとのニーズに合わせた商品開発と、変わらぬ手作りの温かさを大切にしています。近年では、看板商品「明太マドンナ」をはじめとする惣菜パンが多くのメディアやSNSで話題となり、遠方からのお客様も増えております。
+                    </p>
+                    <p>
+                        この度、さらなる品質向上と安定供給、そして従業員が働きやすい環境づくりのため、最新設備の導入と生産体制の革新に取り組んでまいります。
+                    </p>
+                    <p class="text-right font-serif font-bold text-xl mt-6 text-bakery-dark">
+                        代表取締役　佐伯 秀男
+                    </p>
+                </div>
+            </div>
+
+            <div>
+                <h2 class="text-2xl font-bold text-bakery-dark mb-6 flex items-center">
+                    <i data-lucide="user-check" class="mr-3 text-bakery"></i> 代表プロフィール・地域活動
+                </h2>
+                <p class="mb-4 text-gray-700 leading-relaxed">
+                    地域との強固な結びつきを大切にしており、代表の佐伯は以下の役職を務め、地域社会や業界の発展に尽力しております。
+                </p>
+                <ul class="grid grid-cols-1 gap-3 text-sm md:text-base">
+                    <li class="bg-white py-2 px-4 rounded-lg shadow-sm flex items-center border border-gray-100"><i data-lucide="chevron-right" class="w-4 h-4 text-bakery mr-2"></i>墨田区パン洋菓子組合 組合長</li>
+                    <li class="bg-white py-2 px-4 rounded-lg shadow-sm flex items-center border border-gray-100"><i data-lucide="chevron-right" class="w-4 h-4 text-bakery mr-2"></i>すみだ食育goodネット 常務理事</li>
+                    <li class="bg-white py-2 px-4 rounded-lg shadow-sm flex items-center border border-gray-100"><i data-lucide="chevron-right" class="w-4 h-4 text-bakery mr-2"></i>墨田区銘品名店会 理事</li>
+                    <li class="bg-white py-2 px-4 rounded-lg shadow-sm flex items-center border border-gray-100"><i data-lucide="chevron-right" class="w-4 h-4 text-bakery mr-2"></i>東あづま本通り会（商店街） 会長</li>
+                    <li class="bg-white py-2 px-4 rounded-lg shadow-sm flex items-center border border-gray-100"><i data-lucide="chevron-right" class="w-4 h-4 text-bakery mr-2"></i>墨田区商店街連合会 副会長</li>
+                    <li class="bg-white py-2 px-4 rounded-lg shadow-sm flex items-center border border-gray-100"><i data-lucide="chevron-right" class="w-4 h-4 text-bakery mr-2"></i>墨田区食品衛生協会 副会長</li>
+                    <li class="bg-white py-2 px-4 rounded-lg shadow-sm flex items-center border border-gray-100"><i data-lucide="chevron-right" class="w-4 h-4 text-bakery mr-2"></i>東京商工会議所墨田支部 小売商業分科会長</li>
+                    <li class="bg-white py-2 px-4 rounded-lg shadow-sm flex items-center border border-gray-100"><i data-lucide="chevron-right" class="w-4 h-4 text-bakery mr-2"></i>東京都パン商工組合 理事</li>
+                    <li class="bg-white py-2 px-4 rounded-lg shadow-sm flex items-center border border-gray-100"><i data-lucide="chevron-right" class="w-4 h-4 text-bakery mr-2"></i>日本リアルベーカリー協会 理事</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- 看板商品紹介 -->
+        <section class="print-break">
+            <div class="text-center mb-10">
+                <h2 class="text-3xl font-bold text-bakery-dark inline-block relative">
+                    看板商品のご紹介
+                    <div class="absolute -bottom-2 left-0 w-full h-1 bg-bakery rounded-full"></div>
+                </h2>
+            </div>
+            <div class="grid md:grid-cols-2 gap-8">
+                <!-- 明太マドンナ -->
+                <div class="bg-white rounded-2xl overflow-hidden shadow-md group hover:shadow-xl transition-shadow duration-300">
+                    <div class="h-64 overflow-hidden relative bg-gray-100">
+                        <img src="明太マドンナ.png" alt="明太マドンナ" class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500" onerror="this.onerror=null; this.src='https://placehold.co/600x400?text=明太マドンナ';">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold text-bakery-accent mb-2">明太マドンナ</h3>
+                        <p class="text-gray-600">多くのメディアやSNSで話題となり、遠方からのお客様も多数ご来店される当店の看板惣菜パンです。</p>
+                    </div>
+                </div>
+                <!-- カレー番長 -->
+                <div class="bg-white rounded-2xl overflow-hidden shadow-md group hover:shadow-xl transition-shadow duration-300">
+                    <div class="h-64 overflow-hidden relative bg-gray-100">
+                        <img src="カレー番長.png" alt="カレー番長" class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500" onerror="this.onerror=null; this.src='https://placehold.co/600x400?text=カレー番長';">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold text-bakery-dark mb-2">カレー番長</h3>
+                        <p class="text-gray-600">金賞を受賞した、こだわりのカレーがたっぷり詰まった絶品カレーパン。サクサクの衣と旨味溢れるルーが特徴です。</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 経営理念 -->
+        <section class="bg-bakery-dark text-white p-8 md:p-12 rounded-3xl shadow-lg relative overflow-hidden">
+            <div class="absolute top-0 right-0 opacity-10 transform translate-x-1/4 -translate-y-1/4">
+                <i data-lucide="croissant" class="w-64 h-64"></i>
+            </div>
+            <div class="relative z-10">
+                <h2 class="text-3xl font-bold mb-10 text-center">経営理念</h2>
+                <div class="grid md:grid-cols-3 gap-8">
+                    <div class="bg-white/10 backdrop-blur-sm p-6 rounded-xl border border-white/20">
+                        <div class="bg-bakery w-12 h-12 rounded-full flex items-center justify-center mb-4">
+                            <i data-lucide="smile" class="text-white w-6 h-6"></i>
+                        </div>
+                        <h3 class="text-xl font-bold mb-3 text-orange-200">「美味しい」の笑顔のために</h3>
+                        <p class="text-white/90 text-sm leading-relaxed">常に最高の材料と技術で、安心・安全なパンを提供します。</p>
+                    </div>
+                    <div class="bg-white/10 backdrop-blur-sm p-6 rounded-xl border border-white/20">
+                        <div class="bg-bakery w-12 h-12 rounded-full flex items-center justify-center mb-4">
+                            <i data-lucide="map-pin" class="text-white w-6 h-6"></i>
+                        </div>
+                        <h3 class="text-xl font-bold mb-3 text-orange-200">地域と共に歩む</h3>
+                        <p class="text-white/90 text-sm leading-relaxed">地元の皆様の食卓を彩り、地域社会の活性化に貢献します。</p>
+                    </div>
+                    <div class="bg-white/10 backdrop-blur-sm p-6 rounded-xl border border-white/20">
+                        <div class="bg-bakery w-12 h-12 rounded-full flex items-center justify-center mb-4">
+                            <i data-lucide="trending-up" class="text-white w-6 h-6"></i>
+                        </div>
+                        <h3 class="text-xl font-bold mb-3 text-orange-200">進化する老舗</h3>
+                        <p class="text-white/90 text-sm leading-relaxed">伝統を守りながらも、DXや新技術を積極的に取り入れ、従業員の幸福と企業の成長を追求します。</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 会社概要と沿革 -->
+        <section class="grid md:grid-cols-2 gap-12 print-break">
+            <!-- 会社概要 -->
+            <div>
+                <h2 class="text-2xl font-bold text-bakery-dark mb-6 flex items-center">
+                    <i data-lucide="building-2" class="mr-3 text-bakery"></i> 会社概要
+                </h2>
+                <div class="bg-white rounded-xl shadow-sm border border-gray-200 overflow-hidden">
+                    <table class="w-full text-left border-collapse">
+                        <tbody class="divide-y divide-gray-200">
+                            <tr>
+                                <th class="w-1/3 py-4 px-6 bg-gray-50 text-gray-700 font-semibold border-r border-gray-200">会社名</th>
+                                <td class="py-4 px-6">有限会社亀屋</td>
+                            </tr>
+                            <tr>
+                                <th class="py-4 px-6 bg-gray-50 text-gray-700 font-semibold border-r border-gray-200">代表者</th>
+                                <td class="py-4 px-6">代表取締役 佐伯 秀男</td>
+                            </tr>
+                            <tr>
+                                <th class="py-4 px-6 bg-gray-50 text-gray-700 font-semibold border-r border-gray-200">本社所在地</th>
+                                <td class="py-4 px-6">〒131-0043<br>東京都墨田区立花2-1-11</td>
+                            </tr>
+                            <tr>
+                                <th class="py-4 px-6 bg-gray-50 text-gray-700 font-semibold border-r border-gray-200">店舗・工場</th>
+                                <td class="py-4 px-6">
+                                    <ul class="list-disc list-inside space-y-1">
+                                        <li>かめぱん 立花店(本店・工場)</li>
+                                        <li>かめぱん 向島店</li>
+                                        <li>かめぱんカフェ</li>
+                                        <li class="text-bakery-accent font-medium">新セントラルキッチン (立花CK)<br><span class="text-xs text-gray-500 ml-5">※今回整備予定</span></li>
+                                    </ul>
+                                </td>
+                            </tr>
+                            <tr>
+                                <th class="py-4 px-6 bg-gray-50 text-gray-700 font-semibold border-r border-gray-200">創業</th>
+                                <td class="py-4 px-6">昭和27年(1952年)</td>
+                            </tr>
+                            <tr>
+                                <th class="py-4 px-6 bg-gray-50 text-gray-700 font-semibold border-r border-gray-200">資本金</th>
+                                <td class="py-4 px-6">300万円</td>
+                            </tr>
+                            <tr>
+                                <th class="py-4 px-6 bg-gray-50 text-gray-700 font-semibold border-r border-gray-200">事業内容</th>
+                                <td class="py-4 px-6">パン・菓子類の製造および販売</td>
+                            </tr>
+                            <tr>
+                                <th class="py-4 px-6 bg-gray-50 text-gray-700 font-semibold border-r border-gray-200">従業員数</th>
+                                <td class="py-4 px-6">148名<br><span class="text-xs text-gray-500">(パート・アルバイト含む/令和8年1月現在)</span></td>
+                            </tr>
+                            <tr>
+                                <th class="py-4 px-6 bg-gray-50 text-gray-700 font-semibold border-r border-gray-200">主要取引先</th>
+                                <td class="py-4 px-6">三和産業</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!-- 沿革 -->
+            <div>
+                <h2 class="text-2xl font-bold text-bakery-dark mb-6 flex items-center">
+                    <i data-lucide="history" class="mr-3 text-bakery"></i> 沿革
+                </h2>
+                <div class="relative border-l-2 border-bakery ml-3 space-y-8 pb-4">
+                    <div class="relative pl-6">
+                        <div class="absolute w-4 h-4 bg-bakery rounded-full -left-[9px] top-1 border-2 border-white"></div>
+                        <h3 class="font-bold text-lg text-bakery-dark">昭和27年</h3>
+                        <p class="text-gray-600 mt-1">東京都にて創業。地域密着の製パン業を開始。</p>
+                    </div>
+                    <div class="relative pl-6">
+                        <div class="absolute w-4 h-4 bg-bakery rounded-full -left-[9px] top-1 border-2 border-white"></div>
+                        <h3 class="font-bold text-lg text-bakery-dark">平成9年</h3>
+                        <p class="text-gray-600 mt-1">現代表が入社。店舗のリニューアルと新商品開発に着手。</p>
+                    </div>
+                    <div class="relative pl-6">
+                        <div class="absolute w-4 h-4 bg-bakery rounded-full -left-[9px] top-1 border-2 border-white"></div>
+                        <h3 class="font-bold text-lg text-bakery-dark">平成XX年</h3>
+                        <p class="text-gray-600 mt-1">「かめぱん」ブランドを展開。</p>
+                    </div>
+                    <div class="relative pl-6">
+                        <div class="absolute w-4 h-4 bg-bakery rounded-full -left-[9px] top-1 border-2 border-white"></div>
+                        <h3 class="font-bold text-lg text-bakery-dark">令和6年</h3>
+                        <p class="text-gray-600 mt-1">看板商品「明太マドンナ」の販売数が急増し、生産体制強化の検討を開始。</p>
+                    </div>
+                    <div class="relative pl-6">
+                        <div class="absolute w-4 h-4 bg-bakery rounded-full -left-[9px] top-1 border-2 border-white animate-pulse shadow-[0_0_0_4px_rgba(230,161,65,0.2)]"></div>
+                        <h3 class="font-bold text-lg text-bakery-accent">令和7年</h3>
+                        <p class="text-gray-800 font-medium mt-1">立花工場の改修および新セントラルキッチン(CK)の計画を始動。</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 事業展望 -->
+        <section class="bg-gradient-to-br from-orange-50 to-orange-100 p-8 md:p-12 rounded-2xl border border-orange-200 print-break">
+            <div class="max-w-3xl mx-auto">
+                <div class="text-center mb-8">
+                    <span class="bg-bakery text-white px-4 py-1 rounded-full text-sm font-bold tracking-wider mb-3 inline-block">FUTURE VISION</span>
+                    <h2 class="text-3xl font-bold text-bakery-dark">事業展望・第二創業プロジェクト</h2>
+                </div>
+                
+                <div class="bg-white p-6 rounded-xl shadow-sm mb-8 border-l-4 border-bakery-accent">
+                    <h3 class="text-sm text-gray-500 font-bold mb-1">事業テーマ</h3>
+                    <p class="text-lg font-bold text-gray-800">人気商品「明太マドンナ」の増産体制構築と生産性向上による賃上げの実現</p>
+                </div>
+
+                <p class="text-gray-700 leading-relaxed mb-8">
+                    当社では現在、需要の急増に応えるため、立花店工場の改修および近隣へのセントラルキッチン（CK）機能の新設を進めています。最新鋭のオーブンや冷凍冷蔵設備、全自動分割丸目機などを導入することで、以下の実現を目指します。
+                </p>
+
+                <div class="space-y-4">
+                    <div class="bg-white p-5 rounded-lg shadow-sm flex items-start">
+                        <div class="bg-orange-100 p-2 rounded-lg mr-4 mt-1">
+                            <i data-lucide="arrow-up-right" class="text-bakery w-6 h-6"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-gray-800 text-lg mb-1">生産数量の拡大</h4>
+                            <p class="text-gray-600">「明太マドンナ」の製造能力を現在の日産600本から<span class="font-bold text-bakery-accent">1,000本</span>へ引き上げます。</p>
+                        </div>
+                    </div>
+                    <div class="bg-white p-5 rounded-lg shadow-sm flex items-start">
+                        <div class="bg-orange-100 p-2 rounded-lg mr-4 mt-1">
+                            <i data-lucide="coins" class="text-bakery w-6 h-6"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-gray-800 text-lg mb-1">労働環境の改善と賃上げ</h4>
+                            <p class="text-gray-600">生産性の向上により労働時間を短縮し、生み出された利益を原資とした賃上げを実行します。</p>
+                        </div>
+                    </div>
+                    <div class="bg-white p-5 rounded-lg shadow-sm flex items-start">
+                        <div class="bg-orange-100 p-2 rounded-lg mr-4 mt-1">
+                            <i data-lucide="rocket" class="text-bakery w-6 h-6"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-gray-800 text-lg mb-1">次世代型ベーカリーへの進化</h4>
+                            <p class="text-gray-600">単なる「町のパン屋」から高収益・高生産性のモデルへ転換し、将来的なEC販売や冷凍パン事業も見据え、墨田・江東エリアの地域経済を牽引する企業を目指します。</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="bg-bakery-dark text-white text-center py-8 mt-12">
+        <p class="text-sm opacity-80">&copy; 1952-2026 有限会社亀屋 All Rights Reserved.</p>
+    </footer>
+
+    <script>
+        // アイコンの描画
+        lucide.createIcons();
+    </script>
+</body>
+</html>
